@@ -42,7 +42,7 @@
     "node-fetch": "^3.3.2",
     "socket.io": "^4.7.2",
     "socket.io-client": "^4.7.2",
-    "ws": "^8.18.2"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/vscode": "^1.70.0",
